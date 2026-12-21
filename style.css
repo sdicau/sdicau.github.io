@@ -265,3 +265,30 @@ address{max-width:32rem}
 }
 .inline-ref{color:#1554c7;font-weight:700;text-decoration:underline;text-decoration-color:#afcafa;text-underline-offset:.2em}
 .inline-ref:hover{text-decoration-color:currentColor}
+.intro-more,.study-links a{display:inline-flex;align-items:center;gap:.42em;font-weight:700;color:#154fbd;line-height:1.6}
+.intro-more{margin-top:13px;min-height:34px;letter-spacing:-.025em}
+.intro-more:hover,.study-links a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.28em}
+#about,.intro-more{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif}
+#about{letter-spacing:-.024em;font-weight:400}
+#about [lang=en]{font-family:Manrope,Arial,sans-serif}
+#about .overview{max-width:1050px}
+.lab-cover{background:linear-gradient(113deg,#f7faff,#eaf3ff);border-bottom:1px solid var(--line);padding:clamp(44px,6vw,85px) 0}
+.lab-cover h1{margin:21px 0;font-size:clamp(2.1rem,4.2vw,3.6rem);line-height:1.27;letter-spacing:-.055em;text-wrap:balance}
+.lab-cover h1 span{white-space:nowrap}
+#about p{font-size:clamp(1rem,1.32vw,1.14rem);line-height:1.9;text-wrap:pretty;color:#394f6c}
+#about .lab-cover p{max-width:42em}
+.study-links{display:flex;flex-wrap:wrap;gap:5px 24px;margin-top:15px}
+.study-links a{font-size:.96rem;padding:4px 0}
+.study-links a:after{content:"";width:.39em;height:.39em;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
+.study{display:grid;grid-template-columns:24% 1fr;gap:4%;padding:clamp(35px,4.3vw,64px) 0}
+.study+.study{border-top:1px solid var(--line)}
+.study h2{font-size:clamp(1.34rem,2.12vw,1.8rem);line-height:1.45;text-wrap:pretty;letter-spacing:-.04em;margin-bottom:14px}
+.topic{font-weight:700;color:var(--blue);font-size:1.04rem}
+.topic span{display:block;font-size:.9rem;letter-spacing:.05em;margin:0 0 6px;color:#44658e}
+.academic-info .topic{color:var(--ink)}
+@media(max-width:760px){
+ .study{display:block}.topic{margin-bottom:12px}.topic span{display:inline;margin-right:.7rem}
+ .study-links{gap:6px 18px}.study-links a{font-size:.92rem}
+ .lab-cover h1 span{white-space:normal;display:block}
+ .lab-cover .label{font-size:.71rem;letter-spacing:.11em}
+}

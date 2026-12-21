@@ -2,7 +2,7 @@
 
 Chung-Ang University · College of Sport Sciences
 
-[Lab website](https://sdicau.github.io/) · [Members](https://sdicau.github.io/members.html) · [Patents](https://sdicau.github.io/patents.html) · [Funding](https://sdicau.github.io/funding.html) · [Conferences](https://sdicau.github.io/conferences.html) · [Awards](https://sdicau.github.io/awards.html)
+[Lab website](https://sdicau.github.io/) · [연구실 소개](https://sdicau.github.io/about.html) · [Members](https://sdicau.github.io/members.html) · [Patents](https://sdicau.github.io/patents.html) · [Funding](https://sdicau.github.io/funding.html) · [Conferences](https://sdicau.github.io/conferences.html) · [Awards](https://sdicau.github.io/awards.html)
 
 ## Research at Chung-Ang University
 
@@ -14,6 +14,6 @@ Use the public repository `sdicau/sdicau.github.io`. Keep all files at the root 
 
 ## Editing
 
-Update both `papers.js` and the static list under `#results` in `index.html` when publications change. The two lists serve the interactive filters and readers without JavaScript, respectively. Each other page contains its own entries. Keep the navigation consistent across all six pages. Keep canonical URLs and the last significant change date for each page in `sitemap.xml` up to date. The hexadecimal text file in the root is the public IndexNow verification file.
+Update both `papers.js` and the static list under `#results` in `index.html` when publications change. The two lists serve the interactive filters and readers without JavaScript, respectively. Each other page contains its own entries. Keep the navigation consistent across all seven pages. Keep canonical URLs and the last significant change date for each page in `sitemap.xml` up to date. The hexadecimal text file in the root is the public IndexNow verification file.
 
 The Manrope font license is in `OFL.txt`.

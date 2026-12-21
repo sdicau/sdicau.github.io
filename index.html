@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Sports Data Insight Lab | Jea Woog Lee · Chung-Ang University</title>
+<meta name="description" content="Sports Data Insight Lab at Chung-Ang University. Explore Jea Woog Lee’s research in computer vision, sports analytics and digital health, and browse publications by year.">
+<link rel="canonical" href="https://sdicau.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sports Data Insight Lab">
+<meta property="og:title" content="Sports Data Insight Lab | Jea Woog Lee · Chung-Ang University">
+<meta property="og:description" content="Sports Data Insight Lab at Chung-Ang University. Explore Jea Woog Lee’s research in computer vision, sports analytics and digital health, and browse publications by year.">
+<meta property="og:url" content="https://sdicau.github.io/">
+<meta property="og:image" content="https://sdicau.github.io/vision-and-language.webp">
+<meta property="og:image:alt" content="Computer vision tracking soccer players and natural language processing of sports research papers.">
+<link rel="icon" href="./mark.svg">
+<link rel="preload" href="./Manrope.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css?v=7">
+<script src="menu.js?v=7" defer></script>
+<script src="papers.js?v=7" defer></script>
+<script src="lab.js?v=7" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.8"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15.5 15.5 5.5 5.5"/></symbol>
+</svg>
+<a class="skip" href="#publications">Skip to publications</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home"><img src="mark.svg" alt="" width="43" height="36">SDI Lab</a>
+  <nav id="navigation" aria-label="Main navigation">
+   <a href="#home" aria-current="location">Home</a>
+   <div class="research-nav">
+    <button id="research-menu" aria-expanded="false" aria-controls="research-links">Research</button>
+    <div id="research-links" hidden>
+     <a href="#research"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5M8 11l2 2 4-4"/></svg>Research Areas</a>
+     <a href="patents.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21H5a1.5 1.5 0 0 1-1.5-1.5v-16A1.5 1.5 0 0 1 5 2h10l4 4v4M14 2v5h5M7 8h3M7 12h4M7 16h3"/><circle cx="17.5" cy="15" r="3.5"/><path d="M15.5 18v4l2-1.4 2 1.4v-4"/></svg>Patents</a>
+     <a href="funding.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-6 10 6H2Zm3 3v7m4.7-7v7m4.6-7v7m4.7-7v7M2 21h20"/></svg>Funding</a>
+     <a href="conferences.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 4h20M12 16v4m-4 2 4-2 4 2M7 12l3-3 3 2 4-4"/></svg>Conferences</a>
+     <a href="awards.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5c0 4-2 7-5 7S7 12 7 8V3ZM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v4m-4 2h8"/></svg>Awards</a>
+    </div>
+   </div>
+   <a href="#publications">Publications</a>
+   <a href="#professor">Professor</a>
+   <a href="members.html">Members</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M3 6H21M3 12H21M3 18H21"/></svg></button>
+ </div>
+</header>
+<main>
+ <section id="home">
+  <div class="wrap intro">
+   <div class="copy">
+    <div class="label">Chung-Ang University</div>
+    <h1>Sports Data<br><span>Insight Lab</span></h1>
+    <p>We use computer vision to track players in soccer broadcasts and natural language processing to map trends in sports research, news and patents.</p>
+    <div class="pi">
+     <a href="#professor"><img src="lee.jpg" alt="Jea Woog Lee" width="76" height="76"></a>
+     <div><a href="#professor" class="name">Jea Woog Lee, Ph.D.</a><a class="email" href="mailto:yyizeuks@cau.ac.kr"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>yyizeuks@cau.ac.kr</a></div>
+    </div>
+   </div>
+   <img class="hero-art" src="vision-and-language.webp" alt="Tracking boxes follow soccer players across video frames. Keywords from research papers form clusters of related topics." width="1536" height="1024" fetchpriority="high">
+  </div>
+ </section>
+ <section id="research" class="wrap block">
+  <h2>Research Areas</h2>
+  <div class="areas">
+   <article><div class="diagram" id="pitch"></div><h3>Sports Computer Vision</h3><p>We use <a class="inline-ref" href="conferences.html#iohsk-soccer">YOLO</a> to detect players in soccer footage, then track their speed and distance to the nearest opponent.</p></article>
+   <article><div class="diagram" id="network"></div><h3>Natural Language Processing</h3><p>We use <a class="inline-ref" href="conferences.html#nlp-seminar">topic modeling</a> to study how sports technology evolves and how the media cover major events.</p></article>
+   <article><div class="diagram" id="signals"></div><h3>AI Coaching &amp; Digital Health</h3><p>We study how video and physiological signals can help coaches tailor feedback to individual athletes.</p></article>
+  </div>
+  <div class="shortcuts" role="navigation" aria-label="Research categories"><a href="patents.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21H5a1.5 1.5 0 0 1-1.5-1.5v-16A1.5 1.5 0 0 1 5 2h10l4 4v4M14 2v5h5M7 8h3M7 12h4M7 16h3"/><circle cx="17.5" cy="15" r="3.5"/><path d="M15.5 18v4l2-1.4 2 1.4v-4"/></svg>Patents</a><a href="funding.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-6 10 6H2Zm3 3v7m4.7-7v7m4.6-7v7m4.7-7v7M2 21h20"/></svg>Funding</a><a href="conferences.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 4h20M12 16v4m-4 2 4-2 4 2M7 12l3-3 3 2 4-4"/></svg>Conferences</a><a href="awards.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5c0 4-2 7-5 7S7 12 7 8V3ZM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v4m-4 2h8"/></svg>Awards</a></div>
+ </section>
+ <section id="publications" class="block">
+  <div class="wrap">
+   <div class="titlebar">
+    <h2>Publications</h2>
+    <div class="filters">
+     <label class="search"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search publications" placeholder="Search papers, authors or DOI"></label>
+     <label class="select"><select id="index-filter" aria-label="Filter by index or thesis">
+      <option value="">All indexes</option>
+      <option>SSCI</option><option>SCIE</option><option>SCOPUS</option><option>KCI</option>
+      <option>General Journal</option><option>Theses</option>
+     </select></label>
+     <label class="select"><select id="year" aria-label="Filter by year"></select></label>
+    </div>
+   </div>
+   <div class="util"><span class="sr" id="live" aria-live="polite"></span><button id="reset" hidden>Clear filters</button><button id="expand"></button></div>
+   <div id="results"></div>
+   <noscript><a href="https://cau.scholarworks.kr/researcher/ffd675f9-f296-41c8-a751-dfe5f9c53413/item">View publications on ScholarWorks</a></noscript>
+  </div>
+ </section>
+ <section class="block wrap bio" id="professor">
+  <img src="lee.jpg" alt="Jea Woog Lee" width="270" height="270" loading="lazy">
+  <div>
+   <div class="label">Principal Investigator</div>
+   <h2>Jea Woog Lee, Ph.D.</h2>
+   <p class="role">Assistant Professor, College of Sport Sciences, Chung-Ang University</p>
+   <p>Director, Sports Convergence Research Institute</p>
+   <p>Vice President, IOHSK East Asia (2026–2028)</p>
+   <p class="about">How closely do defenders mark an attacker? How does media coverage shift during the Olympics? Professor Lee uses computer vision and natural language processing to examine sport on the field and in the media.</p>
+   <p><strong>Teaching</strong> <span>Sports Video Analysis, Sports Databases, Introduction to Esports</span></p>
+   <div class="academic"><a href="https://sport.cau.ac.kr/u2_faculty">Faculty profile</a><a href="https://cau.scholarworks.kr/researcher/ffd675f9-f296-41c8-a751-dfe5f9c53413/item">ScholarWorks</a><a href="https://orcid.org/0000-0001-8112-407X">ORCID</a></div>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <div class="footcols">
+   <div><h2>Contact</h2><a class="email" href="mailto:yyizeuks@cau.ac.kr"><svg class="icon"><use href="#mail"/></svg>yyizeuks@cau.ac.kr</a><a href="tel:+82316704548">+82 31 670 4548</a></div>
+   <address><strong>College of Sport Sciences, Chung-Ang University</strong><span>4726 Seodong-daero, Daedeok-myeon, Anseong-si, Gyeonggi-do 17546, Republic of Korea</span></address>
+  </div>
+  <div class="bottom"><span>© Sports Data Insight Lab</span><a href="#home">Back to top</a></div>
+ </div>
+</footer>
+</body>
+</html>

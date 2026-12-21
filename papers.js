@@ -27,12 +27,15 @@ const papers = [
   },
   {
     "year": 2026,
-    "title": "Development of an Integrated System for Topic Modeling and Topic Area Identification of Convergence Sports Patent Using Sports Knowledge Based Machine Learning (Patent Application No. 10-2023-0124901 and 10-2023-0124899)",
+    "title": "스포츠 지식 문서 기계학습을 통한 융합 스포츠 특허 토픽 모델링 및 토픽 영역 결정 시스템 통합 개발(특허출원 : 10-2023-0124901, 10-2023-0124899)",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Sport for All",
     "doi": "10.51979/kssls.2026.07.105.9",
     "url": "https://cau.scholarworks.kr/item/eb29df97-1134-4e60-97b4-fcd438211915",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Development of an Integrated System for Topic Modeling and Topic Area Identification of Convergence Sports Patent Using Sports Knowledge Based Machine Learning (Patent Application No. 10-2023-0124901 and 10-2023-0124899)",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2026,
@@ -45,12 +48,15 @@ const papers = [
   },
   {
     "year": 2026,
-    "title": "A Method and System for Real-Time Acquisition of Player Speed and Attacker-Defender Distance in Football Video Using Deep Learning (Patent Application No. 10-2026-0018076)",
+    "title": "딥러닝을 활용한 축구영상의 선수 실시간 속도, 공격수-수비수 실시간 거리 정보를 획득하기 위한 방법 및 시스템(특허출원: 10-2026-0018076)",
     "authors": "Shixu Jin · Jea Woog Lee",
     "journal": "Journal of Sport for All",
     "doi": "10.51979/KSSLS.2026.04.104.387",
     "url": "https://cau.scholarworks.kr/item/3103d367-f342-4120-b64f-331d056a2fb3",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "A Method and System for Real-Time Acquisition of Player Speed and Attacker-Defender Distance in Football Video Using Deep Learning (Patent Application No. 10-2026-0018076)",
+    "authorsKo": "김세욱, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2025,
@@ -59,7 +65,8 @@ const papers = [
     "journal": "International Journal of Applied Sports Sciences",
     "doi": "10.24985/ijass.2025.37.2.136",
     "url": "https://cau.scholarworks.kr/item/38418375-487d-4955-a163-332a46125ae0",
-    "index": "KCI"
+    "index": "KCI",
+    "authorsKo": "유재구, 조용찬, 박성제, 이제욱, 차영회"
   },
   {
     "year": 2025,
@@ -68,7 +75,8 @@ const papers = [
     "journal": "Research in Dance and Physical Activity",
     "doi": "10.26584/RDPA.2025.9.3.213",
     "url": "https://cau.scholarworks.kr/item/66ec366b-734b-460e-b628-040be38ae11f",
-    "index": "KCI"
+    "index": "KCI",
+    "authorsKo": "정우영, 이제욱, 홍혜현"
   },
   {
     "year": 2025,
@@ -80,31 +88,27 @@ const papers = [
   },
   {
     "year": 2025,
-    "title": "Exploring the Knowledge Structure of Korean New Sports Research: Utilization of BERTopic Algorithm-based Topic Modeling",
+    "title": "국내 뉴스포츠 연구의 지식구조 탐색: BERTopic 알고리즘 기반 토픽 모델링의 활용",
     "authors": "Yong-Bum Park · Jea Woog Lee",
     "journal": "Korean Journal of Convergence Science",
     "doi": "10.24826/KSCS.14.4.10",
     "url": "https://cau.scholarworks.kr/item/1bc4ed26-3bcb-437b-b1fc-00f18f41c1f4",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Exploring the Knowledge Structure of Korean New Sports Research: Utilization of BERTopic Algorithm-based Topic Modeling",
+    "authorsKo": "박용범, 이제욱",
+    "journalKo": "한국융합과학회지"
   },
   {
     "year": 2025,
-    "title": "Leisure Sports and Digital Innovation: Prospects for AI, VR/AR, Big Data and Wearable Technologies and Policy Recommendations",
-    "authors": "Jea Woog Lee",
-    "journal": "Journal of Convergence Science Research",
-    "doi": "10.64162/jcsr.01.1.3",
-    "url": "https://kiss.kstudy.com/Detail/Ar?key=4171263",
-    "index": "General Journal"
-  },
-  {
-    "year": 2025,
-    "title": "Exploring Research Trends of Adapted Physical Education for People with Developmental Disabilities: Use of LDA-based topic modelling",
+    "title": "발달장애 대상 특수체육 연구 트랜드 탐색 : LDA 기반 토픽모델링의 활용",
     "authors": "Jin-Woo Ko · Sun Hye Jun · Jea Woog Lee",
     "journal": "Asian Journal of Physical Education and Sport Science",
     "doi": "10.24007/ajpess.2025.13.2.083",
     "url": "https://cau.scholarworks.kr/item/b843198e-e4ae-41ad-bc6b-30468b4b9f0c",
     "kci": "ART003193754",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Exploring Research Trends of Adapted Physical Education for People with Developmental Disabilities: Use of LDA-based topic modelling",
+    "authorsKo": "고진우, 전선혜, 이제욱"
   },
   {
     "year": 2025,
@@ -117,30 +121,39 @@ const papers = [
   },
   {
     "year": 2025,
-    "title": "An Analysis of Paris Olympics Issues Using News Topic Modeling: Monitoring Trends Before, During, and After the Olympics",
+    "title": "뉴스 토픽모델링을 활용한 파리올림픽 전·중·후 이슈 분석",
     "authors": "June Hee Lee · Su Hyeon Park · Young Jae Park · Jea Woog Lee · Sung Je Park",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/kssls.2025.01.99.193",
     "url": "https://cau.scholarworks.kr/item/512fb3a2-e0e1-41b6-9783-e7499a1cc338",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "An Analysis of Paris Olympics Issues Using News Topic Modeling: Monitoring Trends Before, During, and After the Olympics",
+    "authorsKo": "이준희, 박수현, 박영재, 이제욱, 박성제",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2025,
-    "title": "Drone Video and Augmented Reality Glasses-Based Real-Time AI Running Coaching System: Patent Application 10-2024-0162589",
+    "title": "드론 영상 및 증강 현실 글래스 기반 실시간 인공 지능 달리기 코칭 시스템 : 특허출원 10-2024-0162589",
     "authors": "Geonwoo Yang · Junggi Hong · Jea Woog Lee · Seung-Bo Park",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/kssls.2025.01.99.9",
     "url": "https://cau.scholarworks.kr/item/3c8ffcfc-1ee9-4c68-be0d-2a5c88284c47",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Drone Video and Augmented Reality Glasses-Based Real-Time AI Running Coaching System: Patent Application 10-2024-0162589",
+    "authorsKo": "양건우, 홍정기, 이제욱, 박승보",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2024,
-    "title": "Opinion Mining for Sports - Blockchain New Technology: Comparing News Trends in Korea and The Us through Topic Modelling",
+    "title": "오피니언 마이닝을 활용한 스포츠–블록체인 신기술 도출: 토픽 모델링을 통한 한국과 미국의 뉴스 트렌드 비교",
     "authors": "Jea Woog Lee",
     "journal": "Korean Journal of Convergence Science",
     "doi": "10.24826/KSCS.13.5.13",
     "url": "https://cau.scholarworks.kr/item/4aac8176-0f7b-4c8a-b396-9b32ef74f8b4",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Opinion Mining for Sports - Blockchain New Technology: Comparing News Trends in Korea and The Us through Topic Modelling",
+    "authorsKo": "이제욱",
+    "journalKo": "한국융합과학회지"
   },
   {
     "year": 2024,
@@ -160,7 +173,10 @@ const papers = [
     "url": "https://cau.scholarworks.kr/item/37aa859f-6cbe-42f6-8a07-f3d11d9ea11e",
     "related": "10.17496/kmer.2022.24.2.103",
     "kind": "reprint",
-    "index": "KCI"
+    "index": "KCI",
+    "originalTitle": "신문기사 키워드 분석(2016-2020년)을 통한 의사 및 의료에 대한 사회적 요구 분석",
+    "authorsKo": "정한나, 이제욱, 이건호",
+    "journalKo": "의학교육논단"
   },
   {
     "year": 2024,
@@ -171,16 +187,22 @@ const papers = [
     "url": "https://cau.scholarworks.kr/item/b0171088-f9e8-4956-b2a0-fa1b88cdac5a",
     "related": "10.17496/kmer.2022.24.2.93",
     "kind": "reprint",
-    "index": "KCI"
+    "index": "KCI",
+    "originalTitle": "텍스트네트워크 분석을 활용한 국내 의사 직무역량 연구동향 분석",
+    "authorsKo": "김영전, 이제욱, 윤소정",
+    "journalKo": "의학교육논단"
   },
   {
     "year": 2023,
-    "title": "Governance Strategies for Enhancing the Role of e-Sports Policy Institutions",
+    "title": "e스포츠 정책기관 역할 제고를 위한 거버넌스의 역할",
     "authors": "Jea Woog Lee · Yong-Bum Park",
     "journal": "The Journal of Sports and Entertainment Law",
     "url": "https://cau.scholarworks.kr/item/f4d76f44-fb74-4835-b178-bc166ce6cdd6",
     "kci": "ART003023653",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Governance Strategies for Enhancing the Role of e-Sports Policy Institutions",
+    "authorsKo": "이제욱, 박용범",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2023,
@@ -230,23 +252,29 @@ const papers = [
   },
   {
     "year": 2023,
-    "title": "Monitoring Sports Media Public Opinion Under Social Distancing Policies Using News Data Topic Modeling",
+    "title": "뉴스 데이터 토픽 모델링을 활용한 사회적 거리두기 정책에 따른 스포츠 뉴스 미디어 모니터링",
     "authors": "Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2023.26.2.173",
     "url": "https://cau.scholarworks.kr/item/22942201-af40-4820-8a0f-0bf55a760719",
     "kci": "ART002966894",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Monitoring Sports Media Public Opinion Under Social Distancing Policies Using News Data Topic Modeling",
+    "authorsKo": "이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2023,
-    "title": "NLP(Natural Language Processing)-based Golf Law and Policy Research Knowledge Structure Exploration",
+    "title": "자연어 처리(NLP : Natural Language Processing) 기반 골프 법·정책연구 지식구조 탐색",
     "authors": "Jae Jun Nam · Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2023.26.1.297",
     "url": "https://cau.scholarworks.kr/item/70e1e3a0-2168-472e-9e2c-24d7a20cc947",
     "kci": "ART002940348",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "NLP(Natural Language Processing)-based Golf Law and Policy Research Knowledge Structure Exploration",
+    "authorsKo": "남재준, 이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2023,
@@ -286,50 +314,65 @@ const papers = [
   },
   {
     "year": 2022,
-    "title": "Sports Virtual Reality Technology Monitoring through Patent Big Data Analysis: LDA algorithm-based Topic Modeling",
+    "title": "특허 빅데이터 분석을 통한 스포츠-가상현실 기술 모니터링 : LDA 알고리즘 기반 토픽 모델링의 활용",
     "authors": "Jea Woog Lee",
     "journal": "Korean Journal of Convergence Science",
     "doi": "10.24826/KSCS.11.11.11",
     "url": "https://cau.scholarworks.kr/item/da28fe67-f8e2-4538-8385-665c77873fdc",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Sports Virtual Reality Technology Monitoring through Patent Big Data Analysis: LDA algorithm-based Topic Modeling",
+    "authorsKo": "이제욱",
+    "journalKo": "한국융합과학회지"
   },
   {
     "year": 2022,
-    "title": "Strategy to activate sports public data curation service",
+    "title": "스포츠 공공데이터 큐레이션 서비스 활성화를 위한 법적 연구",
     "authors": "Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2022.25.4.195",
     "url": "https://cau.scholarworks.kr/item/21a42337-92f3-47a6-81cb-d44961fcf60e",
     "kci": "ART002903934",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Strategy to activate sports public data curation service",
+    "authorsKo": "이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2022,
-    "title": "Exploring sports science policy issues using news topic modelling",
+    "title": "뉴스 토픽모델링을 활용한 스포츠 과학정책 이슈 탐색",
     "authors": "Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2022.25.3.71",
     "url": "https://cau.scholarworks.kr/item/9169c8de-74e4-4021-b30e-26cb20159aa4",
     "kci": "ART002876492",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Exploring sports science policy issues using news topic modelling",
+    "authorsKo": "이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2022,
-    "title": "Analysis of Social Needs for Doctors and Medicine through a Keyword Analysis of Newspaper Articles (2016–2020)",
+    "title": "신문기사 키워드 분석(2016-2020년)을 통한 의사 및 의료에 대한 사회적 요구 분석",
     "authors": "Hanna Jung · Jea Woog Lee · Geon Ho Lee",
     "journal": "Korean Medical Education Review",
     "doi": "10.17496/kmer.2022.24.2.103",
     "related": "10.17496/kmer.23.041",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Analysis of Social Needs for Doctors and Medicine through a Keyword Analysis of Newspaper Articles (2016–2020)",
+    "authorsKo": "정한나, 이제욱, 이건호",
+    "journalKo": "의학교육논단"
   },
   {
     "year": 2022,
-    "title": "Research Trends on Doctor’s Job Competencies in Korea Using Text Network Analysis",
+    "title": "텍스트네트워크 분석을 활용한 국내 의사 직무역량 연구동향 분석",
     "authors": "Young-Jon Kim · Jea Woog Lee · Sojung Yune",
     "journal": "Korean Medical Education Review",
     "doi": "10.17496/kmer.2022.24.2.93",
     "related": "10.17496/kmer.23.043",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Research Trends on Doctor’s Job Competencies in Korea Using Text Network Analysis",
+    "authorsKo": "김영전, 이제욱, 윤소정",
+    "journalKo": "의학교육논단"
   },
   {
     "year": 2022,
@@ -342,84 +385,101 @@ const papers = [
   },
   {
     "year": 2022,
-    "title": "Policy for Effective Convergence of Sports Blockchain",
+    "title": "스포츠 블록체인의 효과적 융합을 위한 정책 방안",
     "authors": "Jea Woog Lee · Seung-Bo Park",
     "journal": "The Journal of Next-generation Convergence Technology Association",
     "doi": "10.33097/JNCTA.2022.06.03.473",
     "url": "https://cau.scholarworks.kr/item/3f7c6373-03b1-4d01-8ce9-7797ebaffaeb",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Policy for Effective Convergence of Sports Blockchain",
+    "authorsKo": "이제욱, 박승보",
+    "journalKo": "차세대융합기술학회논문지"
   },
   {
     "year": 2022,
-    "title": "Sports-artificial Intelligence Industry-technology Trend Analysis through News Topic Modeling and Social Network Analysis",
+    "title": "뉴스 토픽모델링과 소셜네트워크 분석을 통한 스포츠-인공지능 산업·기술 트렌드 분석",
     "authors": "Jea Woog Lee · Hyun-Jung Kim",
     "journal": "The Korea Journal of Sport",
     "doi": "10.46669/kss.2022.20.1.064",
     "url": "https://cau.scholarworks.kr/item/14874674-c395-4d8a-9e88-98639093a141",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Sports-artificial Intelligence Industry-technology Trend Analysis through News Topic Modeling and Social Network Analysis",
+    "authorsKo": "이제욱, 김현정",
+    "journalKo": "한국스포츠학회지"
   },
   {
     "year": 2022,
-    "title": "The Effect of Non-invasive Brain Stimulation using ICT on High-speed and Low-speed Strength",
+    "title": "ICT를 활용한 비침습적 뇌자극이 고속근력 및 저속근력에 미치는 영향",
     "authors": "Seung-Bo Park · Jea Woog Lee",
     "journal": "Journal of Coaching Development",
     "doi": "10.47684/jcd.2022.03.24.1.166",
     "url": "https://cau.scholarworks.kr/item/218cf7ee-d1f0-423e-942c-56decdebf325",
     "kci": "ART002823631",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Effect of Non-invasive Brain Stimulation using ICT on High-speed and Low-speed Strength",
+    "authorsKo": "박승보, 이제욱",
+    "journalKo": "코칭능력개발지"
   },
   {
     "year": 2022,
-    "title": "Implementation and Verification of Badminton Singles Player Location Tracking System",
+    "title": "배드민턴 단식 선수 위치 추적 시스템 구현 및 검증",
     "authors": "Joonsuk Yang · Jea Woog Lee · Sung Je Park",
     "journal": "The Korea Journal of Sport",
     "doi": "10.46669/kss.2022.20.1.075",
     "url": "https://cau.scholarworks.kr/item/275b3da9-48a8-4820-9241-b5023a63dd6a",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Implementation and Verification of Badminton Singles Player Location Tracking System",
+    "authorsKo": "양준석, 이제욱, 박성제",
+    "journalKo": "한국스포츠학회지"
   },
   {
     "year": 2022,
-    "title": "Community Dance Research Trend according to Culture and Arts Education Policy: Topic Modeling and Social Network Analysis",
+    "title": "문화예술교육 정책에 따른 커뮤니티댄스 연구동향: 토픽모델링 및 소셜네트워크 분석",
     "authors": "Siwan Han · Jea Woog Lee",
     "journal": "The Korea Journal of Sport",
     "doi": "10.46669/kss.2022.20.1.035",
     "url": "https://cau.scholarworks.kr/item/31f1af0d-d6b2-45cb-be9e-8aaad48876c7",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Community Dance Research Trend according to Culture and Arts Education Policy: Topic Modeling and Social Network Analysis",
+    "authorsKo": "한시완, 이제욱",
+    "journalKo": "한국스포츠학회지"
   },
   {
     "year": 2022,
-    "title": "Policy Measures for Effective Convergence of Sports Metaverse",
+    "title": "스포츠 메타버스 기술의 효과적 융합을 위한 정책 방안",
     "authors": "Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2022.25.1.189",
     "url": "https://cau.scholarworks.kr/item/d246d52e-75c4-4236-a3d5-0653ff4a1386",
     "kci": "ART002820159",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Policy Measures for Effective Convergence of Sports Metaverse",
+    "authorsKo": "이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2022,
-    "title": "Method of Deriving New Technology for Sports Industry Based on the 4Th Industry Through Patent Analysis",
+    "title": "특허 분석을 통한 4차 산업 기반 스포츠산업 신기술 도출 방안",
     "authors": "Jea Woog Lee",
     "journal": "Korean Journal of Convergence Science",
     "doi": "10.24826/KSCS.11.2.8",
     "url": "https://cau.scholarworks.kr/item/1f3cee5e-ceca-48d4-bc9d-6c3f9ad929ce",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Method of Deriving New Technology for Sports Industry Based on the 4Th Industry Through Patent Analysis",
+    "authorsKo": "이제욱",
+    "journalKo": "한국융합과학회지"
   },
   {
     "year": 2022,
-    "title": "Development of Deep Learning-based Badminton Player Location Tracking System",
+    "title": "딥러닝 기반 배드민턴 선수 위치 추적시스템 개발",
     "authors": "Joonsuk Yang · Jea Woog Lee · Sung Je Park",
     "journal": "The Korea Journal of Sport",
     "doi": "10.46669/kss.2022.20.2.072",
     "url": "https://cau.scholarworks.kr/item/182636dc-d3fd-4696-b574-5e1da855f83f",
-    "index": "KCI"
-  },
-  {
-    "year": 2021,
-    "title": "Examining the Identity of e-sports",
-    "authors": "Sung-Je Park · Jea Woog Lee",
-    "journal": "Journal of Sports Convergence, 3(1), 29–34",
-    "index": "General Journal"
+    "index": "KCI",
+    "titleEn": "Development of Deep Learning-based Badminton Player Location Tracking System",
+    "authorsKo": "양준석, 이제욱, 박성제",
+    "journalKo": "한국스포츠학회지"
   },
   {
     "year": 2021,
@@ -441,30 +501,39 @@ const papers = [
   },
   {
     "year": 2021,
-    "title": "The Influence of Presence Experience of Sports VR Games on Flow, Attitude, and Intention of Sports Participation",
+    "title": "스포츠 VR게임의 프레즌스 경험이 몰입, 태도 및 스포츠 참여의도에 미치는 영향",
     "authors": "Jea Woog Lee · Hyun-Jung Kim",
     "journal": "The Korean Journal of Physical Education",
     "doi": "10.23949/kjpe.2021.1.60.1.21",
     "url": "https://cau.scholarworks.kr/item/5457bc83-d37a-4afb-b33e-2d617c4952f1",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Influence of Presence Experience of Sports VR Games on Flow, Attitude, and Intention of Sports Participation",
+    "authorsKo": "이제욱, 김현정",
+    "journalKo": "한국체육학회지"
   },
   {
     "year": 2021,
-    "title": "Impact of Multiview eSports Broadcasting Service’ Affordance on Perceived Innovativeness and Continuous Use Intention",
+    "title": "멀티뷰 e스포츠 중계 서비스의 어포던스 특성이 혁신성지각 및 지속사용의도에 미치는 영향",
     "authors": "Hyun-Jung Kim · Jea Woog Lee",
     "journal": "Korean Journal of Sport Management",
     "doi": "10.31308/KSSM.26.1.124",
     "url": "https://cau.scholarworks.kr/item/26d16ebe-dfd0-4457-9351-e80c5e0de52b",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Impact of Multiview eSports Broadcasting Service’ Affordance on Perceived Innovativeness and Continuous Use Intention",
+    "authorsKo": "김현정, 이제욱",
+    "journalKo": "한국스포츠산업경영학회지"
   },
   {
     "year": 2021,
-    "title": "Topic Modeling and Social Network Analysis to Explore Domestic and International Golf News Trends for Decade(2012-2021)",
+    "title": "토픽모델링과 소셜네트워크 분석을 활용한 10년간(2012-2021) 골프 뉴스트렌드 탐색",
     "authors": "Jea Woog Lee · Hyun-Woo Lee · Sung Je Park · Da-Youn Youn",
     "journal": "Journal of Golf Studies",
     "doi": "10.34283/ksgs.2021.15.4.22",
     "url": "https://cau.scholarworks.kr/item/6e5bdf63-c829-4bd8-bd40-4bd0bc890fd1",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Topic Modeling and Social Network Analysis to Explore Domestic and International Golf News Trends for Decade(2012-2021)",
+    "authorsKo": "이제욱, 이현우, 박성제, 윤다연",
+    "journalKo": "골프연구"
   },
   {
     "year": 2021,
@@ -477,23 +546,29 @@ const papers = [
   },
   {
     "year": 2020,
-    "title": "Education and Field Utilization for Activating Virtual Reality Martial Arts Sports",
+    "title": "가상현실 무도 스포츠 활성화를 위한 교육 및 현장 활용방안",
     "authors": "Jea Woog Lee · J. Y. Kim",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2020.23.4.111",
     "url": "https://cau.scholarworks.kr/item/2dddd201-2668-4534-b289-0e7cd20a55e8",
     "kci": "ART002654592",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Education and Field Utilization for Activating Virtual Reality Martial Arts Sports",
+    "authorsKo": "이제욱, 김재엽",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2020,
-    "title": "Professional baseball PPL advertising attributes Brand Awareness, Brand Attitude and Behavioral Influence",
+    "title": "프로야구 PPL광고속성이 브랜드인지, 브랜드태도 및행동의도에 미치는 영향",
     "authors": "Jae Jun Nam · Jea Woog Lee",
     "journal": "Journal of the Korean Applied Science and Technology",
     "doi": "10.12925/jkocs.2020.37.4.1052",
     "url": "https://cau.scholarworks.kr/item/b8ca1f60-1e67-4ed8-ad75-8db6c3cf4454",
     "kci": "ART002623226",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Professional baseball PPL advertising attributes Brand Awareness, Brand Attitude and Behavioral Influence",
+    "authorsKo": "남재준, 이제욱",
+    "journalKo": "한국응용과학기술학회지"
   },
   {
     "year": 2020,
@@ -506,159 +581,210 @@ const papers = [
   },
   {
     "year": 2020,
-    "title": "A Study on the Policy for the Adoption of E-Sports as an Olympic Official Event",
+    "title": "이스포츠의 올림픽 정식종목 채택을 위한 정책 방안",
     "authors": "J. J. Lee · Sung Je Park · Jea Woog Lee · Joonsuk Yang",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2020.23.1.153",
     "url": "https://cau.scholarworks.kr/item/b3be3fb3-abd1-48b6-ad84-528c5068a349",
     "kci": "ART002566228",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "A Study on the Policy for the Adoption of E-Sports as an Olympic Official Event",
+    "authorsKo": "이장주, 박성제, 이제욱, 양준석",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2020,
-    "title": "Influence of Affordance and Flow on Satisfaction on Korean Professional Sports Team’s Application",
+    "title": "프로구단 어플리케이션에 대한 이용자의 어포던스 특성과 몰입이 만족에 미치는 영향",
     "authors": "Jae Jun Nam · Jea Woog Lee",
     "journal": "The Korea Journal of Sport",
     "url": "https://cau.scholarworks.kr/item/72e32eec-f219-403f-a050-9d0d9acfcdab",
     "kci": "ART002573544",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Influence of Affordance and Flow on Satisfaction on Korean Professional Sports Team’s Application",
+    "authorsKo": "남재준, 이제욱",
+    "journalKo": "한국스포츠학회지"
   },
   {
     "year": 2020,
-    "title": "Verification of Technology Acceptance Intention for Artificial Intelligence Healthcare Platform with Health Attitude and User Innovativeness",
+    "title": "건강태도와 혁신성을 적용한 인공지능 헬스케어 플랫폼 기술수용의도 검증",
     "authors": "Jea Woog Lee · Hyun-Jung Kim",
     "journal": "The Korean Journal of Physical Education",
     "doi": "10.23949/kjpe.2020.11.59.6.22",
     "url": "https://cau.scholarworks.kr/item/adc928b7-ad4f-48d8-b843-aaaddfcb5ead",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Verification of Technology Acceptance Intention for Artificial Intelligence Healthcare Platform with Health Attitude and User Innovativeness",
+    "authorsKo": "이제욱, 김현정",
+    "journalKo": "한국체육학회지"
   },
   {
     "year": 2020,
-    "title": "Establish industry, policy and governance direction for e-sports promotion",
+    "title": "이스포츠 진흥을 위한 산업·정책 및 거버넌스 방향성 수립",
     "authors": "J. J. Lee · Sung Je Park · Jea Woog Lee · D. Y. Park · S. S. Kang · T. J. Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2020.23.2.149",
     "url": "https://cau.scholarworks.kr/item/baca6acd-33f0-465e-9643-8b5effbf938e",
     "kci": "ART002593105",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Establish industry, policy and governance direction for e-sports promotion",
+    "authorsKo": "이장주, 박성제, 이제욱, 박대영, 강성식, 이택준",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2020,
-    "title": "The Relationship between Screen Golfer's System Trust and Flow, Athletic Satisfaction, and Perceived Performance",
+    "title": "스크린골프 참여자의 시스템 신뢰와 몰입, 운동만족 및 인지된 경기력과의 관계",
     "authors": "Jea Woog Lee · Se-Jin Yoon · Woong-Tae Na",
     "journal": "Journal of Golf Studies",
     "doi": "10.34283/ksgs.2020.14.4.30",
     "url": "https://cau.scholarworks.kr/item/78aaf291-05f5-4eaf-8c80-f86474933dd4",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Relationship between Screen Golfer's System Trust and Flow, Athletic Satisfaction, and Perceived Performance",
+    "authorsKo": "이제욱, 윤세진, 나웅태",
+    "journalKo": "골프연구"
   },
   {
     "year": 2020,
-    "title": "Validation of the Relationship between Golf Video Content Quality and Pleasure, Satisfaction, and Behavioral Intention",
+    "title": "골프 동영상 콘텐츠품질과 즐거움, 만족, 행동의도 간 관계검증",
     "authors": "Hyun-Woo Lee · Da-Youn Youn · Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Golf Studies",
     "doi": "10.34283/ksgs.2020.14.4.29",
     "url": "https://cau.scholarworks.kr/item/1d6231f7-f92d-47f8-8fbc-57ece7520c67",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Validation of the Relationship between Golf Video Content Quality and Pleasure, Satisfaction, and Behavioral Intention",
+    "authorsKo": "이현우, 윤다연, 박성제, 이제욱",
+    "journalKo": "골프연구"
   },
   {
     "year": 2019,
-    "title": "Social Network Analysis of Correlation between Motor Timing and Golf Skills in Professional Golf Player",
+    "title": "소셜네트워크 분석(SNA)을 활용한 프로골프선수의 운동타이밍과 골프기술의 관계성 연구",
     "authors": "Jin-Hyun Kim · Hyun-Woo Lee · Jea Woog Lee",
     "journal": "Journal of Golf Studies",
     "doi": "10.34283/ksgs.2019.13.3.14",
     "url": "https://cau.scholarworks.kr/item/4e088701-09b0-48e8-aa18-cd5b1173677b",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Social Network Analysis of Correlation between Motor Timing and Golf Skills in Professional Golf Player",
+    "authorsKo": "김진현, 이현우, 이제욱",
+    "journalKo": "골프연구"
   },
   {
     "year": 2019,
-    "title": "Effect of ‘Presence’ Experience through e-sports Broadcasting on Pleasure, Immersion and Persistent Intention",
+    "title": "e스포츠 중계를 통한 프레즌스 경험이 즐거움, 몰입 및 지속사용의도에 미치는 영향",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2019.02.75.253",
     "url": "https://cau.scholarworks.kr/item/034127dc-13bf-49f4-a93a-6070b1026d1e",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Effect of ‘Presence’ Experience through e-sports Broadcasting on Pleasure, Immersion and Persistent Intention",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2019,
-    "title": "Improvement of Law and Institution for Efficient Convergence of 4th Industrial Revolution Technology in Sports",
+    "title": "스포츠 4차 산업혁명 기술의 효과적 융합을 위한 법·제도적 개선방안",
     "authors": "Jung-Ho Choi · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2019.02.75.61",
     "url": "https://cau.scholarworks.kr/item/156ab827-a68e-49fa-9632-af9bfd3c5ba1",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Improvement of Law and Institution for Efficient Convergence of 4th Industrial Revolution Technology in Sports",
+    "authorsKo": "최정호, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2019,
-    "title": "Development of Central Governor Training System Comprising Fitness Wearable Device: Patent Application 20-2018-0001830",
+    "title": "피트니스 웨어러블 기기를 포함하는 중앙 제어 훈련 시스템 개발 : 특허출원 20-2018-0001830",
     "authors": "Seung-Bo Park · Jae Jun Nam · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2019.07.77.9",
     "url": "https://cau.scholarworks.kr/item/1ae3129f-12bc-4294-b000-7af565978c44",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Development of Central Governor Training System Comprising Fitness Wearable Device: Patent Application 20-2018-0001830",
+    "authorsKo": "박승보, 남재준, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2019,
-    "title": "A study on the Improvement of the Legislation for the Sports of e-sports based on VR and AR.",
+    "title": "가상·증강현실 기반 e스포츠의 스포츠화를 위한입법 개선방안 연구",
     "authors": "Jung-Ho Choi · Jea Woog Lee",
     "journal": "The Journal of Sports and Entertainment Law",
     "doi": "10.19051/kasel.2019.22.1.109",
     "url": "https://cau.scholarworks.kr/item/c4559e89-e99e-4db5-9210-37de713c44b3",
     "kci": "ART002446438",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "A study on the Improvement of the Legislation for the Sports of e-sports based on VR and AR.",
+    "authorsKo": "최정호, 이제욱",
+    "journalKo": "스포츠엔터테인먼트와 법"
   },
   {
     "year": 2018,
-    "title": "The Effect of Service Quality and User Innovativeness of VR Sports Broadcasting on Acceptance Intention: Focusing on the Extended Technology Acceptance Model",
+    "title": "VR스포츠중계의 서비스품질과 이용자혁신성이 수용의도에 미치는 영향 : 확장된 기술수용모델(ETAM)을 중심으로",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2018.02.71.269",
     "url": "https://cau.scholarworks.kr/item/ac8450de-3acf-486c-b05a-f0ff9910c4c4",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Effect of Service Quality and User Innovativeness of VR Sports Broadcasting on Acceptance Intention: Focusing on the Extended Technology Acceptance Model",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2018,
-    "title": "Structural Relation between Marketing Mix Strategy of Public Golf Course and Relational Quality & Consumer Behavior",
+    "title": "대중제 골프장의 마케팅믹스 전략과 관계의 질 및 소비자행동의 구조적 관계",
     "authors": "Jae Jun Nam · Kun Ho Han · Jea Woog Lee",
     "journal": "Journal of the Korean Society for Wellness",
     "doi": "10.21097/ksw.2018.08.13.3.265",
     "url": "https://cau.scholarworks.kr/item/b6f58b97-43f4-49c2-9a02-7f64da4828c5",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Structural Relation between Marketing Mix Strategy of Public Golf Course and Relational Quality & Consumer Behavior",
+    "authorsKo": "남재준, 한근호, 이제욱",
+    "journalKo": "한국웰니스학회지"
   },
   {
     "year": 2018,
-    "title": "Study of Sports VR Golf Games through Extended Technology Acceptance Model",
+    "title": "기술수용모델(TAM)과 지각된 혁신성을 적용한 가상현실(VR) 골프게임 수용의도 검증",
     "authors": "Jea Woog Lee · Sung Je Park",
     "journal": "Journal of Golf Studies",
     "doi": "10.34283/ksgs.2018.12.1.1",
     "url": "https://cau.scholarworks.kr/item/d5353aa0-6464-4f40-b404-2756c56c34c2",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Study of Sports VR Golf Games through Extended Technology Acceptance Model",
+    "authorsKo": "이제욱, 박성제",
+    "journalKo": "골프연구"
   },
   {
     "year": 2017,
-    "title": "The Structural Relationship between Innovation Characteristics and Innovation Resistance, Acceptance Intention, and Usage Intention to Sports VR Contents: Comparison of Models According to Innovation Product Recognition Level",
+    "title": "스포츠 VR콘텐츠의 혁신특성과 혁신저항, 수용의도 및 사용의도의 구조적 관계: 혁신제품 인지수준에 따른 모형비교",
     "authors": "Jea Woog Lee · Sung Je Park",
     "journal": "The Korean Journal of Physical Education",
     "doi": "10.23949/kjpe.2017.11.56.6.22",
     "url": "https://cau.scholarworks.kr/item/bf2416a2-ed4e-4455-8475-b09e87878851",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Structural Relationship between Innovation Characteristics and Innovation Resistance, Acceptance Intention, and Usage Intention to Sports VR Contents: Comparison of Models According to Innovation Product Recognition Level",
+    "authorsKo": "이제욱, 박성제",
+    "journalKo": "한국체육학회지"
   },
   {
     "year": 2017,
-    "title": "Structure and use knowledge map of sports field through text mining and social network analysis",
+    "title": "텍스트마이닝과 소셜네트워크 분석을 통한 스포츠 분야 학술 Knowledge Map 구축과 활용",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Korean Journal of Sports Science",
     "doi": "10.35159/kjss.2017.08.26.4.639",
     "url": "https://cau.scholarworks.kr/item/2236ddeb-dcb0-4088-8969-43c88f6a04cb",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Structure and use knowledge map of sports field through text mining and social network analysis",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국체육과학회지"
   },
   {
     "year": 2017,
-    "title": "Analysis of Korean Physical Education History’s Knowledge Structure through Text Mining and Network Analysis",
+    "title": "텍스트마이닝과 네트워크 분석을 통한 한국체육사 연구의 시대별 지적구조 분석",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "The Korean Journal of History for Physical Education, Sport, and Dance",
     "doi": "10.24826/KHSPESD.22.2.6",
     "url": "https://cau.scholarworks.kr/item/b387928e-c7b6-46b3-b234-02cff4015e34",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Analysis of Korean Physical Education History’s Knowledge Structure through Text Mining and Network Analysis",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국체육사학회지"
   },
   {
     "year": 2016,
@@ -670,75 +796,87 @@ const papers = [
   },
   {
     "year": 2016,
-    "title": "Analysis of interdisciplinary Research Knowledge Map in Sports Social Science of Korea",
+    "title": "국내 스포츠 사회과학 분야 통합 학술 지식지도(Knowledge Map) 분석",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Korean Journal of Sport Science",
     "doi": "10.24985/kjss.2016.27.3.561",
     "url": "https://cau.scholarworks.kr/item/ff9565db-baa3-4b77-badb-fa0fbcc26879",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Analysis of interdisciplinary Research Knowledge Map in Sports Social Science of Korea",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "체육과학연구"
   },
   {
     "year": 2016,
-    "title": "Analysis of Research Knowledge Map in Sports Social Science Utilizing Social Network Analysis",
-    "authors": "Jea Woog Lee",
-    "journal": "Graduate School, Chung-Ang University",
-    "doi": "10.23169/cau.000000153547.11052.0000454",
-    "url": "https://m.riss.kr/search/detail/ssoSkipDetailView.do?control_no=e7b8328139c2e88affe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
-    "kind": "phd"
-  },
-  {
-    "year": 2016,
-    "title": "Construct of knowledge Map based on social network analysis of Sports Psychology Keyword",
+    "title": "스포츠 심리학 주제영역 키워드의 소셜 네트워크 분석 기반 학술 지식지도(Knowledge map) 구축",
     "authors": "Sung Je Park · Jea Woog Lee · Hyun-Woo Lee",
     "journal": "The Korean Journal of Physical Education",
     "url": "https://cau.scholarworks.kr/item/417d74bc-8826-44fa-baf0-e8e9f885aaeb",
     "kci": "ART002114101",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Construct of knowledge Map based on social network analysis of Sports Psychology Keyword",
+    "authorsKo": "박성제, 이제욱, 이현우",
+    "journalKo": "한국체육학회지"
   },
   {
     "year": 2016,
-    "title": "Analysis of Korea Sports Psychology Knowledge Map by utilizing Social Network Analysis: Centered on Keywords in Journal of Korean Sport Psychology for 25 years (1990-2014)",
+    "title": "소셜 네트워크 분석(Social Network Analysis)을 활용한 한국스포츠심리학 Knowledge Map 분석 : 25년간(1990-2014) 한국스포츠심리학회지 키워드를 중심으로",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2016.11.66.353",
     "url": "https://cau.scholarworks.kr/item/9aaa4b9f-a3f1-4673-8196-c612c59c8ccc",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Analysis of Korea Sports Psychology Knowledge Map by utilizing Social Network Analysis: Centered on Keywords in Journal of Korean Sport Psychology for 25 years (1990-2014)",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2016,
-    "title": "Resistance innovation and acceptance of virtual reality sports content",
+    "title": "스포츠 가상현실 콘텐츠에 대한 혁신저항과 수용",
     "authors": "Jea Woog Lee · Sung Je Park",
     "journal": "Korean Journal of Sports Science",
     "url": "https://cau.scholarworks.kr/item/9048429a-63a7-4923-8880-a701333c2ff1",
     "kci": "ART002189463",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Resistance innovation and acceptance of virtual reality sports content",
+    "authorsKo": "이제욱, 박성제",
+    "journalKo": "한국체육과학회지"
   },
   {
     "year": 2014,
-    "title": "Big Data era of social network analysis techniques and the use of the sports field strategy",
+    "title": "빅데이터(Big Data) 시대의 소셜 네트워크 분석(Social Network Analysis)기법과 스포츠 분야의 활용전략",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Korean Journal of Sports Science",
     "url": "https://cau.scholarworks.kr/item/4cf3b5d8-1559-4edd-8771-e7988818765b",
     "kci": "ART001927756",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Big Data era of social network analysis techniques and the use of the sports field strategy",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국체육과학회지"
   },
   {
     "year": 2013,
-    "title": "The Future Utility of Sports Public Big Data and the Plan for Its Further Development",
+    "title": "스포츠 공공 빅데이터(Big Data)의 미래 활용가치를 위한 발전방안",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Journal of Sport and Leisure Studies",
     "doi": "10.51979/KSSLS.2013.12.54.539",
     "url": "https://cau.scholarworks.kr/item/fa2c3b2c-518e-4519-bc64-0331975fc085",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "The Future Utility of Sports Public Big Data and the Plan for Its Further Development",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2012,
-    "title": "Structural Relationship among SNS satisfaction, Community Identification, continuous usage intention and Spectatorship Professional Baseball Team SNS(Social Network Service).",
+    "title": "프로야구 구단SNS(Social Network Service) 이용자의 SNS만족, 커뮤니티 동일시, 지속사용의도 및 관람의도와의 관계",
     "authors": "Sung Je Park · Jea Woog Lee",
     "journal": "Korean Journal of Sports Science",
     "url": "https://cau.scholarworks.kr/item/03e49b59-9b11-49f1-9cc6-9aae25a4ee5e",
     "kci": "ART001677593",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Structural Relationship among SNS satisfaction, Community Identification, continuous usage intention and Spectatorship Professional Baseball Team SNS(Social Network Service).",
+    "authorsKo": "박성제, 이제욱",
+    "journalKo": "한국체육과학회지"
   },
   {
     "year": 2012,
@@ -752,37 +890,38 @@ const papers = [
   },
   {
     "year": 2012,
-    "title": "Structural Relationship among Knowledge-sharing Intent & Satisfaction, Continuous Usage Intention, and Watching Intention Professional Baseball Team SNS(Social Network Service)",
+    "title": "프로야구 구단SNS(Social Network Service) 이용자의 지식공유의도와 만족, 지속사용의도 및 관람의도와의 관계",
     "authors": "Jea Woog Lee · Sung Je Park",
     "journal": "Journal of Sport and Leisure Studies",
     "url": "https://cau.scholarworks.kr/item/1fe55414-fbf3-4266-89d7-5b1d432f5b4a",
     "kci": "ART001639693",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Structural Relationship among Knowledge-sharing Intent & Satisfaction, Continuous Usage Intention, and Watching Intention Professional Baseball Team SNS(Social Network Service)",
+    "authorsKo": "이제욱, 박성제",
+    "journalKo": "한국사회체육학회지"
   },
   {
     "year": 2011,
-    "title": "Verification of Structural Model on Collective Intelligence & Continuance Intention of Web2.0-based Sports Web Site",
+    "title": "Web2.0기반 스포츠 웹사이트의 집단지성 및 지속사용의도에 관한 구조모형 검증",
     "authors": "Sung Je Park · Jea Woog Lee · Yong-Bum Park",
     "journal": "Korean Journal of Sports Science",
     "url": "https://cau.scholarworks.kr/item/d5bf690e-2449-4d98-af58-e3f1c12b06d2",
     "kci": "ART001532374",
-    "index": "KCI"
+    "index": "KCI",
+    "titleEn": "Verification of Structural Model on Collective Intelligence & Continuance Intention of Web2.0-based Sports Web Site",
+    "authorsKo": "박성제, 이제욱, 박용범",
+    "journalKo": "한국체육과학회지"
   },
   {
     "year": 2011,
-    "title": "Case Study on Exploration and depth Interview of Effects with Video Analysis: Focus on 400 Metres Relay Men the IAAF World Championship Daegu 2011",
+    "title": "영상분석 활용효과 탐색을 위한 심층면담 사례연구: 2011대구세계육상선수권대회 남자400m계주대표팀을 중심으로",
     "authors": "Sung Je Park · K. M. Park · Jea Woog Lee",
     "journal": "Korean Journal of Sports Science",
     "url": "https://cau.scholarworks.kr/item/26cce360-b366-425b-a35a-22d0ae144696",
     "kci": "ART001621802",
-    "index": "KCI"
-  },
-  {
-    "year": 2010,
-    "kind": "master",
-    "title": "Testing a Structural Model of Collective Intelligence, Satisfaction and Continued Use of Online Sports Information",
-    "authors": "Jea Woog Lee",
-    "journal": "Graduate School, Chung-Ang University",
-    "url": "https://www.riss.or.kr/search/Search.do?colName=bib_t&isDetailSearch=Y&queryText=znCreator%2C%EC%9D%B4%EC%A0%9C%EC%9A%B1&searchGubun=true"
+    "index": "KCI",
+    "titleEn": "Case Study on Exploration and depth Interview of Effects with Video Analysis: Focus on 400 Metres Relay Men the IAAF World Championship Daegu 2011",
+    "authorsKo": "박성제, 박광문, 이제욱",
+    "journalKo": "한국체육과학회지"
   }
 ];

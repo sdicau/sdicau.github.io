@@ -54,18 +54,16 @@ const year=$('#year'),indexFilter=$('#index-filter'),query=$('input[type=search]
 const result=$('#results'),expand=$('#expand'),reset=$('#reset')
 const kinds={
  abstract:'Meeting abstract', conference:'Conference paper',
- master:'Master’s thesis', phd:'Doctoral dissertation',
  accepted:'Accepted · 14 Dec 2026', reprint:'English republication', correction:'Correction'
 }
 const indexes={
  SSCI:'Social Sciences Citation Index',
  SCIE:'Science Citation Index Expanded',
  KCI:'Korea Citation Index',
- SCOPUS:'Scopus',
- 'General Journal':'General Journal'
+ SCOPUS:'Scopus'
 }
-const fold=value=>value.normalize('NFKC').toLowerCase().replace(/[\s.,’'·‐‑–—-]/g,'')
-const searchText=new Map(papers.map(p=>[p,fold([p.title,p.authors,p.journal,p.doi,p.year,kinds[p.kind],p.index,indexes[p.index]].join(' '))]))
+const fold=value=>value.normalize('NFKC').toLowerCase().replace(/[\p{P}\p{Z}\s]/gu,'')
+const searchText=new Map(papers.map(p=>[p,fold([p.title,p.titleEn,p.originalTitle,p.authors,p.authorsKo||'이제욱',p.journal,p.journalKo,p.doi,p.year,kinds[p.kind],p.index,indexes[p.index]].join(' '))]))
 const years=[...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a)
 year.add(new Option('All years',''))
 for(const y of years)year.add(new Option(String(y),String(y)))
@@ -85,18 +83,25 @@ function link(parent,label,url){
 }
 function entry(parent,p){
  const row=node(parent,'article','record')
- const label=p.index||'Thesis'
+ const label=p.index
  const badge=node(row,'span','index-label '+label.toLowerCase().replace(' ','-'),label)
- const details=p.index ? indexes[label] : kinds[p.kind]
- badge.title=p.index && p.kind!=='conference' ? details+' · Journal coverage in '+p.year : details
+ const details=indexes[label]
+ badge.title=p.kind!=='conference' ? details+' · Journal coverage in '+p.year : details
  const info=node(row,'div')
  if(p.kind)node(info,'span','kind',kinds[p.kind])
  const doi=p.doi?'https://doi.org/'+p.doi:''
  const kci=p.kci?'https://www.kci.go.kr/kciportal/landing/article.kci?arti_id='+p.kci:''
- const primary=p.kind==='accepted'||p.kind==='phd'?p.url:kci||doi||p.url
+ const primary=p.kind==='accepted'?p.url:kci||doi||p.url
  const title=node(info,'h3')
+ if(p.titleEn)title.lang='ko'
  if(primary)link(title,p.title,primary)
  else title.textContent=p.title
+ if(p.originalTitle){
+  const original=node(info,'p','original')
+  original.lang='ko'
+  original.append('국문 원제 · ')
+  link(original,p.originalTitle,'https://doi.org/'+p.related)
+ }
  const byline=node(info,'p')
  p.authors.split(' · ').forEach((name,i)=>{
   if(i)byline.append(' · ')
@@ -111,8 +116,8 @@ function entry(parent,p){
   d.setAttribute('aria-label','DOI '+p.doi)
  }
  if(kci)link(links,'KCI record',kci)
- if(p.url)link(links,p.url.includes('riss.')?'RISS':p.url.includes('pubmed.')?'PubMed':p.url.includes('kiss.')?'KISS':p.kind==='accepted'?'Abstract':'ScholarWorks',p.url)
- if(p.related)link(links,p.kind==='reprint'?'Original':'English edition','https://doi.org/'+p.related)
+ if(p.url)link(links,p.url.includes('pubmed.')?'PubMed':p.url.includes('kiss.')?'KISS':p.kind==='accepted'?'Abstract':'ScholarWorks',p.url)
+ if(p.related&&!p.originalTitle)link(links,'English edition','https://doi.org/'+p.related)
 }
 function updateExpand(){
  const groups=all('#results details')
@@ -124,7 +129,7 @@ function render(){
  const filtered=!!(words.length||year.value||indexFilter.value)
  const records=papers.filter(p=>
   (!year.value||String(p.year)===year.value)&&
-  (!indexFilter.value||(p.index||'Theses')===indexFilter.value)&&
+  (!indexFilter.value||p.index===indexFilter.value)&&
   words.every(w=>searchText.get(p).includes(w)))
  reset.hidden=!filtered
  $('#live').textContent=records.length+(records.length===1?' result':' results')

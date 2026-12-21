@@ -14,7 +14,7 @@ button,select,summary{cursor:pointer}
 .icon{width:1.18em;height:1.18em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .wrap{width:min(86%,1190px);margin:auto}
 header{position:sticky;top:0;z-index:10;background:#fffffffa;border-bottom:1px solid var(--line)}
-.bar,.brand,nav,.pi,.email,.filters,.titlebar,.util,.academic,.bottom,.footcols,.search,.label{display:flex;align-items:center}
+.bar,.brand,nav,.profile-contact,.filters,.titlebar,.util,.academic,.bottom,.footcols,.search,.label{display:flex;align-items:center}
 .bar{height:calc(var(--bar) - 1px);gap:clamp(30px,5.4vw,88px)}
 .brand{gap:10px;font-size:1.55rem;letter-spacing:-.055em;font-weight:800;margin-right:auto}
 .brand img{width:40px}
@@ -25,7 +25,7 @@ nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:
 
 #menu{display:none}
 #home{background:linear-gradient(113deg,#f7faff 0%,#f3f9ff 52%,#e7f2ff);overflow:hidden;border-bottom:1px solid #e1ebf7}
-.intro{position:relative;min-height:clamp(525px,41.5vw,592px);display:flex;align-items:center;padding:clamp(52px,4.8vw,75px) 0}
+.intro{position:relative;min-height:clamp(434px,37vw,530px);display:flex;align-items:center;padding:clamp(52px,4.8vw,75px) 0}
 .hero-art{position:absolute;width:59%;height:auto;right:-4%;top:50%;transform:translateY(-50%);mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent 0%,#000 3%,#000 97%,transparent 100%),linear-gradient(to bottom,transparent,#000 3%,#000 95%,transparent);mask-composite:intersect}
 .copy{position:relative;z-index:1;width:45%}
 .label{color:var(--blue);font-size:.81rem;text-transform:uppercase;font-weight:800;letter-spacing:.15em;gap:12px}
@@ -33,11 +33,9 @@ nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:
 h1{font-weight:800;font-size:clamp(3.8rem,6.2vw,5.65rem);line-height:1.04;letter-spacing:-.066em;margin:21px 0 24px}
 h1 span{color:var(--blue)}
 .copy p{font-size:clamp(1rem,1.27vw,1.14rem);line-height:1.66;max-width:29em;text-wrap:pretty;width:96%}
-.pi{gap:17px;margin-top:31px}
-.pi img{border-radius:50%;width:75px;height:75px;box-shadow:0 0 0 3px #fff,0 3px 13px #1b426225;display:block}
-.name{font-size:1.16rem;letter-spacing:-.03em;font-weight:800}
-.email{gap:8px;color:var(--blue);font-weight:650;margin-top:3px;width:max-content}
-.email:hover,.academic a:hover,.links a:hover{text-decoration:underline;text-underline-offset:4px}
+.profile-contact{flex-wrap:wrap;gap:8px 24px;margin-top:14px}
+.profile-contact a,.contact-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:700}
+.profile-contact a:hover,.contact-link:hover,.academic a:hover,.links a:hover{text-decoration:underline;text-underline-offset:4px}
 .block{padding:68px 0 80px}
 h2{font-size:clamp(2rem,2.7vw,2.6rem);font-weight:800;letter-spacing:-.048em;line-height:1.2}
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
@@ -102,7 +100,7 @@ details[open] summary{color:#124ecd;padding-bottom:12px}
 .academic{gap:24px;margin-top:20px;flex-wrap:wrap}
 footer{background:#0b2141;color:white;padding-top:58px}
 footer h2{font-size:2rem;margin-bottom:18px}
-footer .email{color:#8bc6ff;margin-bottom:6px}
+footer .contact-link{color:#8bc6ff}
 footer a:hover{color:#aad7ff}
 address{font-style:normal;line-height:1.8;color:#d2dff0}
 address strong{display:block;color:white}
@@ -120,14 +118,14 @@ address strong{display:block;color:white}
 @media(max-width:910px){
 :root{--bar:68px}.bar{gap:15px}.brand{font-size:1.35rem;gap:7px}.brand img{width:34px}
 nav{display:none}nav.open{display:grid;gap:0;position:absolute;top:var(--bar);left:0;background:white;width:100%;height:auto;padding:10px 5% 20px;border-bottom:1px solid var(--line);box-shadow:0 15px 20px #0b295512}nav a{padding:12px 0}nav a[aria-current]:after{display:none}
-#menu{display:flex;padding:10px 0 10px 6px;font-size:1.25rem}.hero-art{right:-5%;width:55%}.copy{width:51%}.intro{min-height:480px}h1{font-size:clamp(3.2rem,6.7vw,4rem)}
+#menu{display:flex;padding:10px 0 10px 6px;font-size:1.25rem}.hero-art{right:-5%;width:55%}.copy{width:51%}.intro{min-height:400px}h1{font-size:clamp(3.2rem,6.7vw,4rem)}
 .areas{grid-template-columns:1fr}.areas article{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto 1fr;padding:0}.diagram{grid-row:span 2;height:100%;position:relative}.diagram svg{position:absolute}.areas p{margin-bottom:18px}.areas h3{margin-top:17px}
 .titlebar{align-items:flex-start;flex-direction:column}.bio{grid-template-columns:27% 1fr;gap:4%;align-items:start}
 .footcols{align-items:flex-start;flex-direction:column;gap:30px}
 }
 @media(max-width:700px){
 :root{--bar:63px}.wrap{width:89%}.bar{gap:9px}
-.intro{display:block;padding:38px 0 0}.copy{width:100%}.label{font-size:.76rem}.copy p{width:100%;font-size:1rem;line-height:1.56}.pi{margin-top:22px;gap:13px}.pi img{width:59px;height:59px}.name{font-size:1.04rem}.email{font-size:.945rem}
+.intro{display:block;padding:38px 0 0}.copy{width:100%}.label{font-size:.76rem}.copy p{width:100%;font-size:1rem;line-height:1.56}.profile-contact{font-size:.945rem}
 h1{font-size:clamp(3rem,12.6vw,4.3rem);margin:15px 0 18px}.hero-art{position:relative;top:auto;transform:none;width:100%;right:0;display:block;margin:15px 0 12px}
 .block{padding:45px 0}.areas{margin-top:24px;gap:22px}.areas article{display:block;padding-bottom:21px}.diagram{height:140px}.areas h3,.areas p{margin-inline:20px}.areas h3{margin-top:18px;font-size:1.22rem}.areas p{margin-bottom:0}
 .filters{width:100%;margin-top:6px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
@@ -138,7 +136,7 @@ h1{font-size:clamp(3rem,12.6vw,4.3rem);margin:15px 0 18px}.hero-art{position:rel
  .titlebar{padding-bottom:12px}.filters input,.select select{font-size:1rem}.select select{padding:0 25px 0 9px}.select:after{right:10px}
 
 .util{min-height:41px}summary{padding:14px 0;font-size:1.3rem}.entries{padding-inline:17px}.record{display:block;padding:18px 0}.record h3{font-size:1rem}.record p{font-size:.9rem}.links{margin-top:13px;max-width:none;justify-content:flex-start}.links a{font-size:.82rem;padding:5px 9px}
-.bio{display:block}.bio img{width:140px;margin-bottom:22px}.academic{gap:12px 20px}.bottom{margin-top:30px}footer{padding-top:40px}footer .email{font-size:1rem}
+.bio{display:block}.bio img{width:140px;margin-bottom:22px}.academic{gap:12px 20px}.bottom{margin-top:30px}footer{padding-top:40px}
 }
 address{max-width:32rem}
 

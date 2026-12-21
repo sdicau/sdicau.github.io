@@ -2,11 +2,15 @@
 const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s))
 const sections=all('#navigation > a[href^="#"], #research-menu').map(link=>[link,$(link.hash||'#research')])
 function scrollNav(){
- const here=scrollY+innerHeight>=document.documentElement.scrollHeight-3 ? sections.at(-1) : sections.filter(([,section])=>section.getBoundingClientRect().top<120).at(-1)
+ const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-3
+ const professor=sections.find(([,section])=>section.id==='professor')
+ const showingProfessor=location.hash==='#professor' && professor[1].getBoundingClientRect().top>=-1
+ const here=atEnd ? (showingProfessor ? professor : sections.at(-1)) : sections.filter(([,section])=>section.getBoundingClientRect().top<120).at(-1)
  for(const pair of sections)if(pair===here)pair[0].setAttribute('aria-current','location');else pair[0].removeAttribute('aria-current')
 }
 window.addEventListener('scroll',scrollNav,{passive:true})
 window.addEventListener('resize',scrollNav)
+window.addEventListener('hashchange',scrollNav)
 function researchArt(){
  const dark='#104fdc',blue='#2183f8',pale='#77bdff'
  const line=(x,y,u,v,color=blue,w=1.1,opacity=.55)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+color+'" stroke-width="'+w+'" opacity="'+opacity+'"/>'

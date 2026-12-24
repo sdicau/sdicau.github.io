@@ -53,12 +53,8 @@ h2{font-size:clamp(2rem,2.7vw,2.6rem);font-weight:800;letter-spacing:-.048em;lin
 .scie{background:#e2f7f4;color:#00675a;border-color:#bbe8dd}
 .scopus{background:#fff1df;color:#934602;border-color:#f7d2a3}
 .kci{background:#f1eeff;color:#6341b3;border-color:#ded5fb}
-.copy p:lang(ko),.record :lang(ko){font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;line-break:strict;overflow-wrap:anywhere}
+:lang(ko){font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;line-break:strict;overflow-wrap:anywhere}
 .copy p:lang(ko){letter-spacing:-.025em;line-height:1.76;font-weight:400;color:#364f6b}
-.record h3:lang(ko){letter-spacing:-.022em;font-weight:700;line-height:1.56;text-wrap:pretty}
-.record .original{margin:7px 0 10px;font-size:.92rem}
-.record .original a{color:#24466b;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#acbfd9}
-.record .original a:hover{color:var(--blue)}
 .record .kind{color:#485e77}
 .record h3{margin-top:1px}
 .filters label{background:white;border:1px solid #cedaea;border-radius:9px;color:#304363;height:45px}
@@ -265,30 +261,52 @@ address{max-width:32rem}
 }
 .inline-ref{color:#1554c7;font-weight:700;text-decoration:underline;text-decoration-color:#afcafa;text-underline-offset:.2em}
 .inline-ref:hover{text-decoration-color:currentColor}
-.intro-more,.study-links a{display:inline-flex;align-items:center;gap:.42em;font-weight:700;color:#154fbd;line-height:1.6}
-.intro-more{margin-top:13px;min-height:34px;letter-spacing:-.025em}
-.intro-more:hover,.study-links a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.28em}
-#about,.intro-more{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif}
-#about{letter-spacing:-.024em;font-weight:400}
-#about [lang=en]{font-family:Manrope,Arial,sans-serif}
+
+.copy p+p{margin-top:13px}
+.copy p:lang(ko){font-size:clamp(.96rem,1.12vw,1.04rem);max-width:32em}
+.intro-more,.study-links a{display:inline-flex;align-items:center;gap:.65em;font-weight:750;color:#154fbd;line-height:1.45}
+.intro-more{margin-top:18px;min-height:44px}
+.intro-more:hover,.study-links a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.23em}
+.intro-more [lang=ko],.study-links [lang=ko],.skip [lang=ko],.topic [lang=ko],.patents h2 [lang=ko]{display:block;font-size:.9em;font-weight:500;letter-spacing:-.022em;margin-top:2px}
+.intro-more .icon{transition:transform .2s}
+.intro-more:hover .icon{transform:translateX(3px)}
+.translation{margin-top:15px;border-left:2px solid #c7dcf8;padding-left:15px;letter-spacing:-.018em;color:#284363;font-weight:400}
+.translation h4{font-size:1rem;font-weight:700;line-height:1.55;text-wrap:pretty}
+.record .translation p{margin-top:3px}
+.record .translation .journal{font-style:normal}
+.source-label{font-weight:500;color:var(--copy);font-size:.9rem}
+.archive-item .translation{margin-top:20px}
+.archive-item h4{font-size:clamp(1.04rem,1.35vw,1.2rem)}
+.archive-item .translation .institution{font-weight:400;margin-top:5px}
+.patents h1 [lang=ko],.lab-cover h1 [lang=ko]{display:block;font-size:clamp(1.25rem,2.3vw,1.8rem);line-height:1.4;letter-spacing:-.035em;margin-top:10px;font-weight:600;color:#2254a6}
+.patents h2 [lang=ko]{font-size:1rem;margin-top:6px}
 #about .overview{max-width:1050px}
-.lab-cover{background:linear-gradient(113deg,#f7faff,#eaf3ff);border-bottom:1px solid var(--line);padding:clamp(44px,6vw,85px) 0}
-.lab-cover h1{margin:21px 0;font-size:clamp(2.1rem,4.2vw,3.6rem);line-height:1.27;letter-spacing:-.055em;text-wrap:balance}
-.lab-cover h1 span{white-space:nowrap}
-#about p{font-size:clamp(1rem,1.32vw,1.14rem);line-height:1.9;text-wrap:pretty;color:#394f6c}
-#about .lab-cover p{max-width:42em}
-.study-links{display:flex;flex-wrap:wrap;gap:5px 24px;margin-top:15px}
+.lab-cover{background:linear-gradient(113deg,#f7faff,#eaf3ff);border-bottom:1px solid var(--line);padding:clamp(44px,5vw,74px) 0}
+.lab-cover h1{margin:21px 0 25px;font-size:clamp(2rem,4.1vw,3.45rem);line-height:1.14;letter-spacing:-.053em;text-wrap:balance}
+#about p{font-size:clamp(1rem,1.29vw,1.12rem);line-height:1.77;text-wrap:pretty;color:#394f6c}
+#about p:lang(ko){font-size:clamp(.98rem,1.2vw,1.06rem);line-height:1.83;font-weight:400;letter-spacing:-.022em}
+#about p+p{margin-top:14px}
+#about .lab-cover p{max-width:51em}
+.study-links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 30px;margin-top:21px}
 .study-links a{font-size:.96rem;padding:4px 0}
-.study-links a:after{content:"";width:.39em;height:.39em;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
-.study{display:grid;grid-template-columns:24% 1fr;gap:4%;padding:clamp(35px,4.3vw,64px) 0}
+.study-links a:after{content:"";flex:none;width:.39em;height:.39em;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
+.study{display:grid;grid-template-columns:23% minmax(0,1fr);gap:5%;padding:clamp(35px,4.3vw,64px) 0}
 .study+.study{border-top:1px solid var(--line)}
-.study h2{font-size:clamp(1.34rem,2.12vw,1.8rem);line-height:1.45;text-wrap:pretty;letter-spacing:-.04em;margin-bottom:14px}
-.topic{font-weight:700;color:var(--blue);font-size:1.04rem}
-.topic span{display:block;font-size:.9rem;letter-spacing:.05em;margin:0 0 6px;color:#44658e}
+.study h2{font-size:clamp(1.4rem,2.15vw,1.85rem);line-height:1.3;text-wrap:pretty;letter-spacing:-.035em;margin-bottom:14px}
+.study .translation{margin-top:23px;padding-left:19px}
+.study h3{font-size:clamp(1.15rem,1.55vw,1.36rem);line-height:1.48;text-wrap:pretty;letter-spacing:-.033em;margin-bottom:8px}
+.topic{font-weight:750;color:var(--blue);font-size:1.08rem;line-height:1.45}
+.topic .number{display:block;font-size:.88rem;letter-spacing:.06em;margin:0 0 7px;color:#486488}
+.topic [lang=ko]{color:#355a86}
 .academic-info .topic{color:var(--ink)}
+@media(min-width:761px){.intro{padding-block:clamp(42px,3.6vw,60px)}}
 @media(max-width:760px){
- .study{display:block}.topic{margin-bottom:12px}.topic span{display:inline;margin-right:.7rem}
- .study-links{gap:6px 18px}.study-links a{font-size:.92rem}
- .lab-cover h1 span{white-space:normal;display:block}
+ .study{display:block}.topic{margin-bottom:16px}.topic .number{display:inline;margin-right:.7rem}
+ .study-links{gap:7px 20px}.study-links a{font-size:.92rem}
  .lab-cover .label{font-size:.71rem;letter-spacing:.11em}
+ .lab-cover h1{letter-spacing:-.047em}
+ .translation,.study .translation{padding-left:12px}
+ .translation h4{font-size:.98rem}
+ .copy p:lang(ko){max-width:none;line-height:1.68}
+ .intro-more{margin-top:14px}
 }

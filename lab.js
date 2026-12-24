@@ -93,22 +93,31 @@ function entry(parent,p){
  const kci=p.kci?'https://www.kci.go.kr/kciportal/landing/article.kci?arti_id='+p.kci:''
  const primary=p.kind==='accepted'?p.url:kci||doi||p.url
  const title=node(info,'h3')
- if(p.titleEn)title.lang='ko'
- if(primary)link(title,p.title,primary)
- else title.textContent=p.title
- if(p.originalTitle){
-  const original=node(info,'p','original')
-  original.lang='ko'
-  original.append('국문 원제 · ')
-  link(original,p.originalTitle,'https://doi.org/'+p.related)
+ const english=p.titleEn||p.title
+ if(primary)link(title,english,primary)
+ else title.textContent=english
+ function authors(parent,names,separator){
+  const byline=node(parent,'p')
+  names.split(separator).forEach((name,i)=>{
+   if(i)byline.append(' · ')
+   if(/^(?:(?:Jea Woog|Jeawoog|Jea W\.|J\.W\.|J\.-U\.) Lee|이제욱)$/.test(name))node(byline,'strong','',name)
+   else byline.append(name)
+  })
  }
- const byline=node(info,'p')
- p.authors.split(' · ').forEach((name,i)=>{
-  if(i)byline.append(' · ')
-  if(/^(Jea Woog|Jeawoog|Jea W\.|J\.W\.|J\.-U\.) Lee$/.test(name))node(byline,'strong','',name)
-  else byline.append(name)
- })
+ authors(info,p.authors,' · ')
  node(info,'p','journal',p.journal)
+ const korean=p.titleEn?p.title:p.originalTitle
+ if(korean){
+  const translation=node(info,'div','translation')
+  translation.lang='ko'
+  const subtitle=node(translation,'h4')
+  const url=p.originalTitle?'https://doi.org/'+p.related:primary
+  if(p.originalTitle)node(subtitle,'span','source-label','국문 원제 · ')
+  if(url)link(subtitle,korean,url)
+  else subtitle.append(korean)
+  if(p.authorsKo)authors(translation,p.authorsKo,', ')
+  if(p.journalKo)node(translation,'p','journal',p.journalKo)
+ }
  const links=node(row,'div','links')
  if(doi&&p.kind!=='accepted'){
   const d=link(links,'DOI',doi)
